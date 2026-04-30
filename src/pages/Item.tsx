@@ -10,7 +10,7 @@ import {
 function Item() {
     return (
         <div>
-            <h1>Regresi Linear - by Elbert</h1>
+            <h1>Regresi Linear - by Ethan</h1>
         </div>
     )
 }
